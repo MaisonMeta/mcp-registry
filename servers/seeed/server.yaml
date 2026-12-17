@@ -1,0 +1,21 @@
+name: seeed
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - image
+    - video
+    - remote
+about:
+  title: Seeed.ai
+  description: Quote, generate and save images and video on a scoped canvas
+  icon: https://seeed.ai/seeed_favicon.png
+remote:
+  transport_type: streamable-http
+  url: https://seeed.ai/mcp
+oauth:
+  - provider: seeed
+    secret: seeed.personal_access_token
+    env: SEEED_PERSONAL_ACCESS_TOKEN
